@@ -1,0 +1,153 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th,
+table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+table th {
+  background: #eee;
+  font-weight: bold;
+}
+
+.action-btns {
+  display: flex;
+  gap: 10px;
+}
+
+.delete-btn {
+  background: crimson;
+}
+
+.delete-btn:hover {
+  background: #a50022;
+}
+
+.edit-btn {
+  background: #ff9800;
+}
+
+.edit-btn:hover {
+  background: #cf7b00;
+}
+/* General Page Layout */
+.page {
+   width: 100vw;
+  height: 100vh;
+  background: linear-gradient(135deg, #181c24, #111315);
+  animation: gradientAnimation 6s ease infinite;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* Card Styling */
+.card, .team-card, .employee-card {
+ .login-card {
+  width: 360px;
+  padding: 40px;
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+
+  animation: fadeSlide 1s ease forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+}
+
+/* Headings */
+.page h2 {
+ color: #fff;
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+
+  background: #4aa8ff;
+  color: #000;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* Input Fields */
+input, select {
+  width: 100%;
+  padding: 8px 12px;
+  margin: 8px 0 16px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* Lists */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+
+  color: #fff;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Forms in Employees/Teams */
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+}
+
+/* Small utility classes */
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.text-muted {
+  color: #fff;
+  font-size: 0.9em;
+}
